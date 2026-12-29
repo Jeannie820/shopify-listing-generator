@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify 上新"
+  short_description: "发商品实拍和参数，自动生成 Shopify 中英文文案、套图、SEO 和预览包"
+  default_prompt: "用 $shopify-launch 根据本次商品图片和参数完成中英双语 Shopify 上新文案和整套商品图，按款整理并交付预览和下载包。"
