@@ -4,7 +4,30 @@
 
 它在本地整理上新素材。无需提供 Shopify 账号或 API 密钥，也不会登录店铺、修改商品或自动发布。
 
-[安装](#install) · [第一次上新](#first-listing) · [查看交付文件](#files) · [常见问题](#faq) · [English](#english)
+[针织袜实拍案例](#knit-socks) · [安装](#install) · [第一次上新](#first-listing) · [查看交付文件](#files) · [常见问题](#faq) · [English](#english)
+
+<a id="knit-socks"></a>
+## 实际案例 · 从 1 张针织袜实拍到 7 张商品图
+
+原图里只有**一只**袜子。卖家确认按**一双**出售后，AI 在白底主图中展示了完整的一双。
+
+| 生成前 · 单只实拍 | 生成后 · 01 主图 |
+| :---: | :---: |
+| [![原始实拍，一只红色针织袜平放在浅色桌面上，带绿色搭带及圣诞树贴花](examples/knit-socks/original.jpg)](examples/knit-socks/original.jpg) | [![AI 生成的白底主图，两只红色针织袜上下平行排列](examples/knit-socks/preview/01-pair.webp)](examples/knit-socks/full/01-pair.png) |
+
+**商品参数**　红色针织袜，毛线材质，有弹性。袜长 **24 cm**，单只净重 **50 g**，每份 **1 双（2 只）**。
+
+### 其余 6 张 AI 生成图
+
+| 02 · 全貌 | 03 · 居家 | 04 · 搭带 |
+| :---: | :---: | :---: |
+| [![单只红色针织袜斜放在米白色背景上](examples/knit-socks/preview/02-single.webp)](examples/knit-socks/full/02-single.png) | [![一双针织袜放在阳光下的圆木凳上](examples/knit-socks/preview/03-bedside.webp)](examples/knit-socks/full/03-bedside.png) | [![浅绿色针织搭带和袜口花边特写](examples/knit-socks/preview/04-instep-strap.webp)](examples/knit-socks/full/04-instep-strap.png) |
+| **05 · 贴花** | **06 · 手持** | **07 · 节日** |
+| [![袜尖的绿色圣诞树贴花与彩色圆饰](examples/knit-socks/preview/05-tree-applique.webp)](examples/knit-socks/full/05-tree-applique.png) | [![双手托起袜跟和袜尖，展示整只袜子的外形](examples/knit-socks/preview/06-in-hands.webp)](examples/knit-socks/full/06-in-hands.png) | [![深绿色背景上的一双红色针织袜，旁边有松枝和松果](examples/knit-socks/preview/07-holiday.webp)](examples/knit-socks/full/07-holiday.png) |
+
+点击图片可查看大图，也可浏览 [原始实拍](examples/knit-socks/original.jpg) 和 [7 张完整 PNG（1254 × 1254）](examples/knit-socks/full)。
+
+> **上架前核对**　7 张成图都根据同一张实拍生成，织纹、搭带和圆饰的位置可能与实物有差异。手持图仅展示外形，24 cm 指袜长，不能据此推算适穿鞋码。
 
 <a id="install"></a>
 ## 安装到 Codex
@@ -109,6 +132,8 @@ Python 脚本在本机读写文件，预览无需联网。模型处理图片和�
 
 <a id="english"></a>
 ## English quick start
+
+[See the before-and-after example](#knit-socks). One original photo shows a single red knit sock. The seller confirmed that the product is sold as a pair, so the first of seven AI-generated images shows both socks. Each sock is 24 cm long and weighs 50 g.
 
 Install the [shopify-launch skill](skills/shopify-launch) in Codex. Upload product photos and verified specifications together, then use `$shopify-launch` if you want to select it explicitly. Label the photos by SKU when multiple variants appear.
 
